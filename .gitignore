@@ -1,0 +1,6 @@
+# Dataset (download from UCI, see README)
+data/*.csv
+data/*.xlsx
+Online Retail.xlsx
+.ipynb_checkpoints/
+__pycache__/
